@@ -1,0 +1,44 @@
+# Install the CUDA 12.1 PyTorch wheels first; see README.md.
+torch==2.5.1
+torchvision==0.20.1
+torchaudio==2.5.1
+triton==3.1.0; sys_platform == 'linux'
+numpy==1.26.4
+Pillow
+scipy
+safetensors
+accelerate
+tqdm
+
+# Model runtimes.
+einops>=0.7
+termcolor>=2.3
+loguru>=0.7
+av>=14.0
+diffusers==0.35.1
+transformers==4.51.3
+tokenizers>=0.20.3
+regex
+ftfy
+imageio
+imageio-ffmpeg
+easydict
+omegaconf
+cloudpickle
+filelock
+PyYAML
+typing-extensions
+moviepy>=1.0,<2.0
+openai
+opencv-python-headless
+huggingface-hub
+sageattention==1.0.6; sys_platform == 'linux'
+xfuser==0.4.3
+
+# Humming CUDA bindings.
+cuda-python==12.9.7
+cuda-bindings==12.9.9
+cuda-pathfinder==1.8.3
+
+# Install flash-attn==2.7.4.post1 separately after PyTorch with
+# --no-build-isolation; see README.md.

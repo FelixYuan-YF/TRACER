@@ -1,0 +1,61 @@
+--- a/humming/include/humming/arith/epilogue_arith.cuh
++++ b/humming/include/humming/arith/epilogue_arith.cuh
+@@ -37,6 +37,8 @@
+   static constexpr bool kHasChannelWeightScale = Ctx::kHasChannelWeightScale;
+   static constexpr bool kHasTensorWeightScale = Ctx::kHasTensorWeightScale;
+   static constexpr bool kUseNativeChannelScale = Ctx::kUseUmma && ElementA::kBits <= 8 && kHasChannelWeightScale;
++  // Preserve recovered FP32 per-channel scales through the epilogue.
++  static constexpr bool kFp32ChannelScale = kIsChannelWeightScale && ElementBS::kBits == 32;
+   static constexpr bool kHasZeroPoint = Ctx::kHasZeroPoint;
+   static constexpr bool kUseNativeDequantB =
+       Ctx::kUseNativeDequant && kUseNativeWeightDequant<ElementQB, ElementB>;
+@@ -148,6 +150,19 @@
+       regs.x = regs.x * gs_f32;
+       regs.y = regs.y * gs_f32;
+     }
++    if constexpr (kFp32ChannelScale) {
++      static_assert(!kIsF16Accum && !Ctx::kUseUmma && !Ctx::kUseWgmma);
++      static_assert(kExpOffset.x == 0 && !kIsChannelWeightScale2);
++      const float *scales = reinterpret_cast<const float *>(bs);
++      regs.x = __fmul_rn(regs.x, scales[2 * col]);
++      regs.y = __fmul_rn(regs.y, scales[2 * col + 1]);
++      if constexpr (kHasBias) {
++        const scalar_t2 *bias_pair = reinterpret_cast<const scalar_t2 *>(bias);
++        float2 b = this->num22float2(bias_pair[col]);
++        regs.x = __fadd_rn(regs.x, b.x);
++        regs.y = __fadd_rn(regs.y, b.y);
++      }
++    }
+   };
+ 
+   CUDA_INLINE
+@@ -193,6 +208,8 @@
+ 
+   CUDA_INLINE
+   void may_apply_on_smem_write(uint32_t &regs, uint32_t row, uint32_t col) {
++    // FP32 channel scales and bias were applied before narrowing to ElementC.
++    if constexpr (kFp32ChannelScale) return;
+     may_process_on_smem_write(row, col);
+ 
+     auto apply_exp_offset = [&]() {
+--- a/humming/include/humming/memory/s2r_loader/loader_bs.cuh
++++ b/humming/include/humming/memory/s2r_loader/loader_bs.cuh
+@@ -195,6 +195,18 @@
+ 
+   CUDA_INLINE
+   void load_layout2(const int4 *smem_ptr, uint32_t *regs_ptr, int32_t iter_id) {
++    if constexpr (kIsChannel && ElementBS::kBits == 32 && !kUseWgmma) {
++      // N32 channel-scale packing: adjacent pairs for each N8 MMA tile.
++      const uint32_t *source = reinterpret_cast<const uint32_t *>(smem_ptr);
++      PRAGMA_UNROLL
++      for (uint32_t col = 0; col < WarpShape::N / 8; col++) {
++        uint32_t n = ctx.n_warp_offset() + col * 8 + (ctx.lane_id() % 4) * 2;
++        uint32_t offset = n / 32 * 32 + (n % 8 / 2) * 8 + (n % 32 / 8) * 2;
++        regs_ptr[2 * col] = source[offset];
++        regs_ptr[2 * col + 1] = source[offset + 1];
++      }
++      return;
++    }
+     uint32_t lane_id = ctx.lane_id();
+     uint32_t n_warp_id = ctx.n_warp_id();
+ 

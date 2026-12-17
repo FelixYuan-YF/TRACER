@@ -1,0 +1,396 @@
+{
+  "repository": "https://github.com/SkyworkAI/Matrix-Game",
+  "revision": "71c3cd7f741311f8100f6cf9cde942b6c1378d11",
+  "source_subdirectory": "Matrix-Game-2",
+  "license": "MIT for Matrix-Game; Apache-2.0 for Wan-derived code. See LICENSE, WAN-LICENSE.txt, wan/README.md and original per-file notices.",
+  "scope": "Python sources for Matrix-Game-2 inference and demos, configuration, dependencies, setup, upstream READMEs and the repository-root LICENSE.",
+  "excluded": [
+    "assets/",
+    "demo_images/",
+    "model weights"
+  ],
+  "local_changes": "Normalized terminal newlines, edited docstrings and removed obsolete comments. Runtime integration lives outside this directory.",
+  "files": [
+    {
+      "path": "README.md",
+      "upstream_path": "Matrix-Game-2/README.md",
+      "upstream_git_blob": "a2c1339a881a75ddbcf9629cf095122822646c66",
+      "sha256": "a05ce0d277146c1aa3ca5583c64faa5c6768f5b42be5e08830ae0b5de818a8fc"
+    },
+    {
+      "path": "configs/distilled_model/gta_drive/config.json",
+      "upstream_path": "Matrix-Game-2/configs/distilled_model/gta_drive/config.json",
+      "upstream_git_blob": "002a215feccd7c50d654482b8c70859268619439",
+      "sha256": "6ccc006d6354f6da1ed3c8f545557118ad2d56675043a9436ffea173bbcac826"
+    },
+    {
+      "path": "configs/distilled_model/templerun/config.json",
+      "upstream_path": "Matrix-Game-2/configs/distilled_model/templerun/config.json",
+      "upstream_git_blob": "db712b54fa42d26eb05b6c864d1176b0dbc9d8da",
+      "sha256": "bc180cccd48b2a5a85eeebb77297c38d97f5268fcb5fb12ab42b1cfa9fe0f32c"
+    },
+    {
+      "path": "configs/distilled_model/universal/config.json",
+      "upstream_path": "Matrix-Game-2/configs/distilled_model/universal/config.json",
+      "upstream_git_blob": "c016f5954e47de8e62f1164718149789b9a5a257",
+      "sha256": "9624b794bc2ddfa10c6cd94f9e0b3eba2f8d03b9e4ef458ee2eb01ff17332dd5"
+    },
+    {
+      "path": "configs/foundation_model/config.json",
+      "upstream_path": "Matrix-Game-2/configs/foundation_model/config.json",
+      "upstream_git_blob": "5216a65c798973a09fe0c60d9c1147362431f9ab",
+      "sha256": "612e8a42cdca3a5d362f4f682be7657bf22f3f83a25d656413b95cff8619da2f"
+    },
+    {
+      "path": "configs/inference_yaml/inference_gta_drive.yaml",
+      "upstream_path": "Matrix-Game-2/configs/inference_yaml/inference_gta_drive.yaml",
+      "upstream_git_blob": "428ae6f53eaa433a878b204d129f0c75055f3471",
+      "sha256": "06f19ee6f0875bb88b58a1c478586231c8372b8b0e90d650f542392abbd52e68"
+    },
+    {
+      "path": "configs/inference_yaml/inference_templerun.yaml",
+      "upstream_path": "Matrix-Game-2/configs/inference_yaml/inference_templerun.yaml",
+      "upstream_git_blob": "c3a1f30c105bae7a65325a02bbe6a4ba7c5cb1ef",
+      "sha256": "f342eb58c331fb7f37a9ca86ac0d0075e5991953380145b41f6ffb7e160c0a17"
+    },
+    {
+      "path": "configs/inference_yaml/inference_universal.yaml",
+      "upstream_path": "Matrix-Game-2/configs/inference_yaml/inference_universal.yaml",
+      "upstream_git_blob": "adec83e8175fbe1c0159e0e39e34e7635c319de4",
+      "sha256": "39c802871223db2c084bdc313729fa552f554055f8bd94ac3b284bd984d5293f"
+    },
+    {
+      "path": "demo_utils/constant.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/constant.py",
+      "upstream_git_blob": "371a5f9c82a7a634390cc634f502ab1a9298b917",
+      "sha256": "f569c84620d7b51b05e532037e2664d00a72f71e87fcfd375d8497db927782aa"
+    },
+    {
+      "path": "demo_utils/memory.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/memory.py",
+      "upstream_git_blob": "c9758df6dffaed70887f2ec3bf14d9fa49181c32",
+      "sha256": "ca0b31c93019f802e1312d512591ae6bea35b450064cdde19b6202779f50bb7f"
+    },
+    {
+      "path": "demo_utils/taehv.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/taehv.py",
+      "upstream_git_blob": "8531563e7d8da9cf5b1f93f46fda8215f50ed769",
+      "sha256": "55bc5643044dcd991c97bada8e549ab046629c6f72aab769ea837b31798d53b5"
+    },
+    {
+      "path": "demo_utils/utils.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/utils.py",
+      "upstream_git_blob": "a24aefb4d8074acdce8fe3d32f6e37c07c4d6baa",
+      "sha256": "f539911c5317323e24cdbcb331dc66645f6e7a1e6c68aa8ed4bb24effefa9843"
+    },
+    {
+      "path": "demo_utils/vae.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/vae.py",
+      "upstream_git_blob": "7c80925194127bc6f96759b1893a08c3d440e0bc",
+      "sha256": "0b938e1e356a221b8c9ac1c64e554bfd01016b609752ab760805829303deb034"
+    },
+    {
+      "path": "demo_utils/vae_block3.py",
+      "upstream_path": "Matrix-Game-2/demo_utils/vae_block3.py",
+      "upstream_git_blob": "1a8d45e0281e7e1508a94da84f9f1501d536c881",
+      "sha256": "da585e1ebbcd225584560e03772ac6c891fdf3be59da8824bd669ded85fb2943"
+    },
+    {
+      "path": "inference.py",
+      "upstream_path": "Matrix-Game-2/inference.py",
+      "upstream_git_blob": "f4df03bda84a07a365507a5146938effb5352ffe",
+      "sha256": "b9a26cb21b8ecf23f80e7868d290c596e8e4c0b12a83c22bce9119ec6dd1152f"
+    },
+    {
+      "path": "inference_streaming.py",
+      "upstream_path": "Matrix-Game-2/inference_streaming.py",
+      "upstream_git_blob": "51e3b98dfbece4ebab7146844b8956179742a562",
+      "sha256": "bc104b20053f9c5c516fabfeafbe6c8c1d4e0d50193d9dc8b80c7715d6b28ae7"
+    },
+    {
+      "path": "pipeline/__init__.py",
+      "upstream_path": "Matrix-Game-2/pipeline/__init__.py",
+      "upstream_git_blob": "98bee94d1d983ec8bf9a2c8e08fb70dbcdef3409",
+      "sha256": "263dc844048c37ae79a72e1c78b170fee570b22e7d58c5c71f0735b9262d98fe"
+    },
+    {
+      "path": "pipeline/causal_inference.py",
+      "upstream_path": "Matrix-Game-2/pipeline/causal_inference.py",
+      "upstream_git_blob": "05b3b5d0ae65e7e9c953b783b3054c4cabda4dee",
+      "sha256": "d3b200417253810aa2b1097aa02041a562cb3fae92170052ae232204aa63cf12"
+    },
+    {
+      "path": "requirements.txt",
+      "upstream_path": "Matrix-Game-2/requirements.txt",
+      "upstream_git_blob": "cc12e51564d7300e897d0a9051d485729c0ac4ae",
+      "sha256": "b1d2787977233fa6c645af8af6a5842992e38ac21e7bd9fff7f18ad54664b49b"
+    },
+    {
+      "path": "setup.py",
+      "upstream_path": "Matrix-Game-2/setup.py",
+      "upstream_git_blob": "ad29af472d17616a7b952c6883d9af0838dfaf76",
+      "sha256": "c9c86b6bb3ad76c4068623bdde8cf96bdd41f1400955b2025bf924427406727f"
+    },
+    {
+      "path": "utils/conditions.py",
+      "upstream_path": "Matrix-Game-2/utils/conditions.py",
+      "upstream_git_blob": "5bee5c71de9b45d7a069339b9857601903d3f1cc",
+      "sha256": "7a485b3c4686fcf84b0813b1395db6b57aae9971e46b63c3aef39ad0cf79c750"
+    },
+    {
+      "path": "utils/misc.py",
+      "upstream_path": "Matrix-Game-2/utils/misc.py",
+      "upstream_git_blob": "94cf29feb244eeac4f65b113f7a0c16f59d6442f",
+      "sha256": "610bead16d50d99fabdccb2e9ce3c20fa1fa1cd3bdf735d7ff7ffda978bfe195"
+    },
+    {
+      "path": "utils/scheduler.py",
+      "upstream_path": "Matrix-Game-2/utils/scheduler.py",
+      "upstream_git_blob": "cde3f85c8046b2d5e697b827f4531a3410c20e9a",
+      "sha256": "8594726b0aed7d998341304ee051a7dbd0cfa0a6c73a13075b687059e45cec6f"
+    },
+    {
+      "path": "utils/visualize.py",
+      "upstream_path": "Matrix-Game-2/utils/visualize.py",
+      "upstream_git_blob": "6a062370e83f68fd03de5ed7f3a234465ac92900",
+      "sha256": "e12534096065dcab02311013086ea8c9494d1f0f972b29777b25853dbf82ce0a"
+    },
+    {
+      "path": "utils/wan_wrapper.py",
+      "upstream_path": "Matrix-Game-2/utils/wan_wrapper.py",
+      "upstream_git_blob": "537a1f4da37ef9d4ec5f3e42e705dc88333c9ff8",
+      "sha256": "e5493b8308b71cd536d894053d06918d37b285ca5c942c6f48a3e9bcd6cfec82"
+    },
+    {
+      "path": "wan/README.md",
+      "upstream_path": "Matrix-Game-2/wan/README.md",
+      "upstream_git_blob": "a93545c06f2a2f6f07176f6c2caa149a2f113941",
+      "sha256": "3a0446e44d186c52cfd45207ef32ff883d201f01564feb76f3d500197fa6a34a"
+    },
+    {
+      "path": "wan/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/__init__.py",
+      "upstream_git_blob": "df36ebed448a3399aac4a4de252e061a22033855",
+      "sha256": "d9390f993a448bd679ac8d5254620ca6b5d2bc450f65bbf5f4a64c82cb4f4a99"
+    },
+    {
+      "path": "wan/configs/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/configs/__init__.py",
+      "upstream_git_blob": "02149b4e2ac2088993017cac087b446aca44d1ba",
+      "sha256": "7b782183abca0e09c3efbc8ff02ab12c50c023d59642f6077cc16d1a23fa8bac"
+    },
+    {
+      "path": "wan/configs/shared_config.py",
+      "upstream_path": "Matrix-Game-2/wan/configs/shared_config.py",
+      "upstream_git_blob": "34031a858d44efcbd02c956186f9541e4d665da0",
+      "sha256": "e3785cd01cff5763f83159ccc242f2d17435ba8dcef99f4a70db958c88e7f5ab"
+    },
+    {
+      "path": "wan/configs/wan_i2v_14B.py",
+      "upstream_path": "Matrix-Game-2/wan/configs/wan_i2v_14B.py",
+      "upstream_git_blob": "f14eb7dac32ef9499eb1d4015a37120f3c8d4bc6",
+      "sha256": "2d5a3ff4326a5b1c1c8d564f8a8829fe30879cb99fe0ad1b18c236ecb43aac54"
+    },
+    {
+      "path": "wan/configs/wan_t2v_14B.py",
+      "upstream_path": "Matrix-Game-2/wan/configs/wan_t2v_14B.py",
+      "upstream_git_blob": "282054a12825d1d08eebab0760cba92936d71084",
+      "sha256": "a1d8f5f876fa20c4f58c5ee5433ca0d5e2cdf37accef7c97bc0c5aee7ba8db8c"
+    },
+    {
+      "path": "wan/configs/wan_t2v_1_3B.py",
+      "upstream_path": "Matrix-Game-2/wan/configs/wan_t2v_1_3B.py",
+      "upstream_git_blob": "1d2ce5569f37e2d100bc2f366cbed9e6081dbf68",
+      "sha256": "28dea1d8ef2095d7ddd1e2506e7b498ba698b32e962bdbc79d6d7da3ca5a6d0c"
+    },
+    {
+      "path": "wan/distributed/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/distributed/__init__.py",
+      "upstream_git_blob": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "wan/distributed/fsdp.py",
+      "upstream_path": "Matrix-Game-2/wan/distributed/fsdp.py",
+      "upstream_git_blob": "f879fa7a65b38eea4b3aba7bc89092220955e04f",
+      "sha256": "a20cbd8ea747db64226eb21e5e848c44cc2ccf95a76efbf13956efe8e9f900a3"
+    },
+    {
+      "path": "wan/distributed/xdit_context_parallel.py",
+      "upstream_path": "Matrix-Game-2/wan/distributed/xdit_context_parallel.py",
+      "upstream_git_blob": "7f1bf77a95e7b2995377da2fa98797b7a57c1d1b",
+      "sha256": "7a9aa5080472446b42b321985b561e7e440d0d61c0cfe1b42bd9270e79a8d499"
+    },
+    {
+      "path": "wan/image2video.py",
+      "upstream_path": "Matrix-Game-2/wan/image2video.py",
+      "upstream_git_blob": "012b6f3fadf154db77290a21dabd17400e91df7e",
+      "sha256": "46348294457e81210c70d40c6a1be6e24e5b749a48bf4aaac3febb6bd8e155ee"
+    },
+    {
+      "path": "wan/modules/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/__init__.py",
+      "upstream_git_blob": "f8935bbb45ab4e3f349d203b673102f7cfc07553",
+      "sha256": "6cba8c084de01455a914a3b5620e0a286d4dee2c39143b6508bb8fac87e71b4b"
+    },
+    {
+      "path": "wan/modules/action_module.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/action_module.py",
+      "upstream_git_blob": "6bc55582ba03c2866581cf4084d573a1d6887271",
+      "sha256": "1a32fdc739eacbdd1231aa8786412872b7d2dec085147640b5fb19a620370723"
+    },
+    {
+      "path": "wan/modules/attention.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/attention.py",
+      "upstream_git_blob": "17de90c52e4c867bd7c2304d3b3b09839d7471f2",
+      "sha256": "e334a246bc4ea0d3e4f6ec3483394f694b9d6fc9779e858b4daf3ac8c1e580df"
+    },
+    {
+      "path": "wan/modules/causal_model.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/causal_model.py",
+      "upstream_git_blob": "211041ef145448d2323e884512373c6c9f0636c6",
+      "sha256": "d6a1acebd40cb0a3b6ce2c382b4e46fca738a682f67bfcfe65bfbad1b3b3d2b7"
+    },
+    {
+      "path": "wan/modules/clip.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/clip.py",
+      "upstream_git_blob": "9fa81eeac6d8da617c01d3e3429fd32230c03f33",
+      "sha256": "2ab8672603a998422defb897e16531608750737ab8d631520b055bda93aba35c"
+    },
+    {
+      "path": "wan/modules/model.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/model.py",
+      "upstream_git_blob": "ab9fb6c1794dea3cec939e413db4dd94d8f5ca49",
+      "sha256": "1edc4593fb773701bb1ee2ab085f6568c571a69cd0c5410b895631fc6eb4fb75"
+    },
+    {
+      "path": "wan/modules/posemb_layers.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/posemb_layers.py",
+      "upstream_git_blob": "4e0b7ba6370644e14857018a4199bd8dc078215f",
+      "sha256": "714301a899ca2837f8dc92394782df42ac39b7b8ae7d4fdf42dca00ace0b1e39"
+    },
+    {
+      "path": "wan/modules/t5.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/t5.py",
+      "upstream_git_blob": "c841b044a239a6b3d0f872016c52072bc49885e7",
+      "sha256": "8b0cebf3192c542f92a344255a06c203df3ba24160715899a055cc8de0cd930f"
+    },
+    {
+      "path": "wan/modules/tokenizers.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/tokenizers.py",
+      "upstream_git_blob": "121e591c48f82f82daa51a6ce38ae9a27beea8d2",
+      "sha256": "cf5b189c1ae017326efadab2fc6380ba223fa7a59d0be6464bd264db53c76934"
+    },
+    {
+      "path": "wan/modules/vae.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/vae.py",
+      "upstream_git_blob": "c50dea913c32eccf971fd528bb15b3173ea5f9b9",
+      "sha256": "a4c1d9362f25a1bef463ac51caed4097317c007d4d87887b02a3a733fdbc48d5"
+    },
+    {
+      "path": "wan/modules/xlm_roberta.py",
+      "upstream_path": "Matrix-Game-2/wan/modules/xlm_roberta.py",
+      "upstream_git_blob": "4bd38c1016fdaec90b77a6222d75d01c38c1291c",
+      "sha256": "7e27d93573b5fb0fef1c9db9205264453bd30dcb1404c38031f24ed9c84b8d4a"
+    },
+    {
+      "path": "wan/text2video.py",
+      "upstream_path": "Matrix-Game-2/wan/text2video.py",
+      "upstream_git_blob": "96cfa78ed92cb14ebbfa20e1bf2f641252902824",
+      "sha256": "ca344c0f24d3d305dd93a0433dc88a212e5d815bb8a784f8f54fc9fa98ff06c1"
+    },
+    {
+      "path": "wan/utils/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/__init__.py",
+      "upstream_git_blob": "6e9a339e69fd55dd226d3ce242613c19bd690522",
+      "sha256": "4a8d71cd9feefa65d51770ee8351a07cd6ebe82f9b75fef1ddaf0f30b4db502c"
+    },
+    {
+      "path": "wan/utils/fm_solvers.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/fm_solvers.py",
+      "upstream_git_blob": "6cdb1ee0f431622ca7e04fea982d0bcd59e1e3d7",
+      "sha256": "f7254e3ac5c6c6715317cdf991d927cde61c1400ad73851be41fc51ce5ecba5d"
+    },
+    {
+      "path": "wan/utils/fm_solvers_unipc.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/fm_solvers_unipc.py",
+      "upstream_git_blob": "4c6010d12bccc1477a6dfd898be93440ea5bc3c0",
+      "sha256": "de622aced9aa5022622509295e5a0e40589b53f59ce13cf64061af9e99af5f66"
+    },
+    {
+      "path": "wan/utils/prompt_extend.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/prompt_extend.py",
+      "upstream_git_blob": "2b44ffcfe5b2ea7c35317c2113981134714f2f31",
+      "sha256": "f00f7f03ed5dc6d7648290c3d9b0f80b33d71692958542c447d722acc42dcbd6"
+    },
+    {
+      "path": "wan/utils/qwen_vl_utils.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/qwen_vl_utils.py",
+      "upstream_git_blob": "f40ddcc2d3e02b525bf9e95aaf157b844ffd99f3",
+      "sha256": "cc2e71a68283c08661f67f7858b2b5045bd0c6664fc0bedfaa7f82c0a667f0ac"
+    },
+    {
+      "path": "wan/utils/utils.py",
+      "upstream_path": "Matrix-Game-2/wan/utils/utils.py",
+      "upstream_git_blob": "9cf7b7fb9b6d4069b937ac7f056e3f5865e31761",
+      "sha256": "ebf33b0c4dc69a62faca6243d58bfa890ea4fb9c056e7c1ef0fa501cbbe22566"
+    },
+    {
+      "path": "wan/vae/wanx_vae.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae.py",
+      "upstream_git_blob": "66d6f81b9182f16c8e138d5230d3a53f4484668c",
+      "sha256": "9fd083187ef88cc1765082609cb1b7279bd38ac3f5c3ca398a72a1c686d05bd4"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/__init__.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/__init__.py",
+      "upstream_git_blob": "cb47f7f4da4787d86fb4db1cd7675ed97484e048",
+      "sha256": "3d572abe8f9fe9e56abca42305d1509cc3480b537f988729ad0c0129d16c3bd0"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/attention.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/attention.py",
+      "upstream_git_blob": "4dbbe03fc79e1eb1509dfd98720b60196144878d",
+      "sha256": "23fe7c6f6e4065242d95e5e188cb2d1a16bd283f05dca7e7e878977158fcfdbc"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/clip.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/clip.py",
+      "upstream_git_blob": "5322564edfbeb5c6f0a7d9cb4abc79b00d7add8c",
+      "sha256": "0645136872dc34854020b3c80c85e8b6cdb61f606f96c91ca95e06ccf1e2c666"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/tokenizers.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/tokenizers.py",
+      "upstream_git_blob": "121e591c48f82f82daa51a6ce38ae9a27beea8d2",
+      "sha256": "cf5b189c1ae017326efadab2fc6380ba223fa7a59d0be6464bd264db53c76934"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/vae.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/vae.py",
+      "upstream_git_blob": "e450c20beeaaa03111653a80614a92c67dafb6eb",
+      "sha256": "42d84d91c70f51bac7877c5569cdad5e6b01db41772f5e97e4bd73cbaef99eb1"
+    },
+    {
+      "path": "wan/vae/wanx_vae_src/xlm_roberta.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wanx_vae_src/xlm_roberta.py",
+      "upstream_git_blob": "4bd38c1016fdaec90b77a6222d75d01c38c1291c",
+      "sha256": "7e27d93573b5fb0fef1c9db9205264453bd30dcb1404c38031f24ed9c84b8d4a"
+    },
+    {
+      "path": "wan/vae/wrapper.py",
+      "upstream_path": "Matrix-Game-2/wan/vae/wrapper.py",
+      "upstream_git_blob": "21b2170ad6e47a80cb6e8780f4cba2b12846c030",
+      "sha256": "f02c3c8f9a4af9a686870eba8df24853d2096b3fa235a949a0db623db863db12"
+    },
+    {
+      "path": "LICENSE",
+      "upstream_path": "LICENSE",
+      "upstream_git_blob": "f212cd244983c6b09a98f7abc0969d89a8c663bf",
+      "sha256": "ee101bfb8d12c8b5085869a2ee37e122ebb062440bfd8adb0e90ab4a111c8fef"
+    }
+  ],
+  "release_omissions": [
+    "demo_utils/vae_torch2trt.py: unused TensorRT calibration/export utility"
+  ]
+}
