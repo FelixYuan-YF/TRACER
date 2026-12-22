@@ -1,7 +1,7 @@
 'use strict';
 
 window.TRACER_PROJECT_LINKS = {
-  arxiv: ''
+  arxiv: 'https://arxiv.org/abs/2612.35525'
 };
 
 function arxivAbstract(value) {
