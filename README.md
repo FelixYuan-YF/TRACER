@@ -26,7 +26,7 @@
 
 <p align="center">
   <a href="https://felixyuan-yf.github.io/TRACER/"><img src="https://img.shields.io/static/v1?label=Project&amp;message=Website&amp;color=8A2BE2" alt="Project: Website"></a>
-  <img src="https://img.shields.io/static/v1?label=Paper&amp;message=arXiv&amp;color=red&amp;logo=arxiv" alt="Paper: arXiv">
+  <a href="https://arxiv.org/abs/2612.35525"><img src="https://img.shields.io/static/v1?label=Paper&amp;message=arXiv&amp;color=red&amp;logo=arxiv" alt="Paper: arXiv"></a>
   <a href="https://huggingface.co/FelixYuan-YF/TRACER"><img src="https://img.shields.io/static/v1?label=Checkpoints&amp;message=Hugging%20Face&amp;color=yellow&amp;logo=huggingface" alt="Checkpoints: Hugging Face"></a>
 </p>
 
