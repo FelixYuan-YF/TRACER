@@ -25,9 +25,9 @@
 <br>
 
 <p align="center">
-  <a href="https://felixyuan-yf.github.io/TRACER/"><img src="https://img.shields.io/static/v1?label=Project&amp;message=Website&amp;color=8A2BE2" alt="Project: Website"></a>
+  <a href="https://robbyant-research.github.io/TRACER/"><img src="https://img.shields.io/static/v1?label=Project&amp;message=Website&amp;color=8A2BE2" alt="Project: Website"></a>
   <a href="https://arxiv.org/abs/2612.35525"><img src="https://img.shields.io/static/v1?label=Paper&amp;message=arXiv&amp;color=red&amp;logo=arxiv" alt="Paper: arXiv"></a>
-  <a href="https://huggingface.co/FelixYuan-YF/TRACER"><img src="https://img.shields.io/static/v1?label=Checkpoints&amp;message=Hugging%20Face&amp;color=yellow&amp;logo=huggingface" alt="Checkpoints: Hugging Face"></a>
+  <a href="https://huggingface.co/Robbyant-Research/TRACER"><img src="https://img.shields.io/static/v1?label=Checkpoints&amp;message=Hugging%20Face&amp;color=yellow&amp;logo=huggingface" alt="Checkpoints: Hugging Face"></a>
 </p>
 
 <p align="center">
@@ -58,7 +58,7 @@ C++ compiler. To get the TRACER source, clone the `main` branch or download
 its source ZIP. For a Git checkout, run the following commands.
 
 ```bash
-git clone --branch main --single-branch https://github.com/FelixYuan-YF/TRACER.git
+git clone --branch main --single-branch https://github.com/robbyant-research/TRACER.git
 cd TRACER
 ```
 
@@ -107,17 +107,16 @@ export TRACER_HUMMING_ROOT="$PWD/upstream/humming-runtime"
 ### Model weights
 
 Use [`download_checkpoints.sh`](download_checkpoints.sh) to download the base
-model assets, quantized weights and matching TRACER correction. It uses the
-[Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli).
+model assets and a matched pair of quantized weights and TRACER corrections
+from [Robbyant-Research/TRACER](https://huggingface.co/Robbyant-Research/TRACER).
+The script uses the [Hugging Face CLI](https://huggingface.co/docs/huggingface_hub/guides/cli).
+If an upstream model requires access, sign in with `hf auth login`.
 
-If a model repository requires access, sign in with `hf auth login` using an
-account that has read access. The script downloads quantized weights and
-corrections from
-[FelixYuan-YF/TRACER](https://huggingface.co/FelixYuan-YF/TRACER) by default.
-To select another checkpoint repository, set `HF_RELEASE_REPO` or pass its
-model ID with `--repo`. The command-line option takes precedence.
+Set `HF_RELEASE_REPO` once in your shell for all the examples below.
+To override it for a single download, pass the model ID with `--repo`.
 
 ```bash
+export HF_RELEASE_REPO="Robbyant-Research/TRACER"
 export TRACER_DATA_ROOT="$HOME/tracer-assets"
 
 # HY-World 1.5: GPTQ W4A8 + TRACER
@@ -132,7 +131,7 @@ The example saves `quant_model.pt` and `tracer.pt` together in
 Across the four models, the two methods cover 20 checkpoint pairs.
 The layout is `<model>/W<weight-bits>A<activation-bits>_<method>/`, using
 `GPTQ` or `TurboBoA` for the method suffix. Always use both files from
-the same directory for TRACER. The [model card](https://huggingface.co/FelixYuan-YF/TRACER)
+the same directory for TRACER. The [model card](https://huggingface.co/Robbyant-Research/TRACER)
 uses HY-World GPTQ W4A6 in its example. Add `--activation-bits 6` to both
 the GPTQ W4A8 commands for HY-World to use that pair.
 
