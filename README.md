@@ -379,6 +379,19 @@ official checkout for HY-World and LingBot.
 
 </details>
 
+## Citation
+
+If you find [TRACER](https://arxiv.org/abs/2612.35525) helpful in your research, we would appreciate a citation.
+
+```bibtex
+@article{yuan2026tracer,
+  title={TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models},
+  author={Yuan, Yufeng and Li, Shuaiting and Wang, Jiahao and Chen, Jingye and Wang, Qiuyu and Ouyang, Hao and Shen, Yujun and Shen, Haibin and Yao, Yao},
+  journal={arXiv preprint arXiv:2612.35525},
+  year={2026}
+}
+```
+
 ## Acknowledgements
 
 We thank the authors of HY-WorldPlay, Matrix-Game, LingBot-World, Humming,
