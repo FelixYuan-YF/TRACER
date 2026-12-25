@@ -13,6 +13,61 @@
 <script defer src="assets/results.js"></script>
 <script defer src="assets/videos/hero.js"></script>
 <script defer="" src="app.js"></script><script defer="" src="experience.js"></script>
+<style data-public-only="">
+.paper-citation {
+  margin-top: clamp(32px, 5vw, 72px);
+  scroll-margin-top: 24px;
+}
+.citation-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.citation-header h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: -.025em;
+}
+.citation-copy:not([hidden]) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-width: 138px;
+  min-height: 40px;
+  padding: 8px 16px;
+  font-size: .875rem;
+  font-weight: 500;
+  color: var(--ink);
+  cursor: pointer;
+  border: 1px solid var(--line);
+  border-radius: 100px;
+  background: var(--control-surface);
+}
+.citation-copy:hover { background: var(--control-hover); }
+.citation-copy[data-copied] { color: var(--accent); }
+.citation-status:not(:empty) { margin-bottom: 12px; font-size: .875rem; }
+.paper-citation pre {
+  margin: 0;
+  padding: clamp(16px, 2vw, 28px);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--soft);
+  font: .875rem/1.65 ui-monospace, SFMono-Regular, Consolas, "Liberation Mono", monospace;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+.paper-citation pre::first-line { color: var(--accent); }
+.paper-citation code { font: inherit; }
+@media (max-width: 600px) {
+  .citation-copy:not([hidden]) { min-width: 126px; min-height: 44px; padding-inline: 12px; }
+  .paper-citation pre { font-size: .8125rem; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
@@ -432,6 +487,57 @@
 </div></section>
 <section class="efficiency-section section-space chapter" id="efficiency"><div class="wrap efficiency-layout"><div><p class="eyebrow">DESIGNED TO STAY LIGHT</p><h2>Recover quality.<br/>Keep the low-bit advantage.</h2><p class="efficiency-description">The correction leaves the base quantizer in place, adding a small amount of inference overhead while preserving its memory savings.</p><p class="hardware-note">LingBot-World 2.0 14B · GPTQ W4A8 + TRACER vs. BF16<br/>4 × RTX 5880 Ada, 48 GiB each · approximately 5-second videos</p></div><div class="efficiency-stats"><div><strong>30.7<span>%</span></strong><p>Lower end-to-end latency</p><small>32.42 s → 22.47 s</small></div><div><strong>34.4<span>%</span></strong><p>Lower peak GPU memory</p><small>43.09 GiB → 28.27 GiB</small></div></div><p class="efficiency-note">Peak memory is the maximum across four GPUs. Both variants use context-parallel generation with full-history KV caching. The quantized configuration also fits the text encoder on GPU; BF16 keeps it on CPU.</p></div></section>
 <section class="paper-section wrap section-space chapter" id="paper"><div class="paper-content"><div><p class="eyebrow">THE RESEARCH</p><img alt="TRACER" class="paper-wordmark" height="48" src="assets/tracer-wordmark.svg" width="260"/><h2 class="paper-title">Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models</h2><p>The paper covers the formulation, quantitative comparisons, ablations, and implementation details.</p><a class="button primary" data-project-link="arxiv" href="https://arxiv.org/abs/2612.35525" rel="noopener" target="_blank">Read the full paper</a></div><div class="abstract-block"><h3>In a nutshell.</h3><p>Quantization makes causal world models more compact, but can degrade visual quality as generation proceeds. TRACER calibrates self-attention K/V projections on the quantized model’s own trajectories, using full-precision targets and temporal response sensitivity to fit a compact correction.</p><p>The result is a post-quantization calibration method that works with existing quantizers, with closed-form fitting and teacher-free inference.</p></div></div>
+<section class="paper-citation" id="citation" data-public-only="" aria-labelledby="citation-title">
+  <div class="citation-header">
+    <h3 id="citation-title">Cite TRACER</h3>
+    <button type="button" class="citation-copy" hidden>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
+        <rect x="8" y="8" width="13" height="13" rx="2"></rect>
+        <path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v9a1 1 0 0 0 1 1h1"></path>
+      </svg>
+      <span aria-live="polite">Copy BibTeX</span>
+    </button>
+  </div>
+  <div class="citation-status" role="status"></div>
+  <pre><code id="bibtex">@article{yuan2026tracer,
+  title={TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models},
+  author={Yuan, Yufeng and Li, Shuaiting and Wang, Jiahao and Chen, Jingye and Wang, Qiuyu and Ouyang, Hao and Shen, Yujun and Shen, Haibin and Yao, Yao},
+  journal={arXiv preprint arXiv:2612.35525},
+  year={2026}
+}</code></pre>
+</section>
 <footer class="footer paper-footer"><a aria-label="Back to top" class="brand" href="#"><img alt="TRACER" height="20" src="assets/tracer-wordmark.svg" width="108"/></a><p>Temporal Response-Aware Calibration for Error Reduction</p><a data-project-link="arxiv" href="https://arxiv.org/abs/2612.35525" rel="noopener" target="_blank">Paper</a></footer></section>
 </main>
+<script data-public-only="">
+(() => {
+  const button = document.querySelector('#citation .citation-copy');
+  const label = button.querySelector('span');
+  const code = document.getElementById('bibtex');
+  const status = document.querySelector('#citation .citation-status');
+  let reset;
+  function resetButton() {
+    button.removeAttribute('data-copied');
+    label.textContent = 'Copy BibTeX';
+  }
+  button.hidden = false;
+  button.addEventListener('click', async () => {
+    clearTimeout(reset);
+    status.textContent = '';
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      button.setAttribute('data-copied', '');
+      label.textContent = 'Copied!';
+      reset = setTimeout(resetButton, 2000);
+    } catch {
+      resetButton();
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      status.textContent = 'BibTeX selected. Use your device’s Copy command.';
+    }
+  });
+})();
+</script>
 </body></html>
